@@ -932,12 +932,12 @@ alias ka = kubectl apply -f
 alias kg = kubectl get
 alias kd = kubectl describe
 alias kdel = kubectl delete
-alias kl = kubectl logs
+alias kl = kubectl logs -f
+alias klp = kubectl logs  # logs without follow
 alias kgpo = kubectl get pod
 alias kgd = kubectl get deployments
 alias kc = kubectx
 alias kns = kubens
-alias kl = kubectl logs -f
 alias ke = kubectl exec -it
 
 source ~/.config/nushell/env.nu
